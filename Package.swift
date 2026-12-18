@@ -4,7 +4,7 @@
 import PackageDescription
 import Foundation
 
-private let packageVersion = "26.8.0"
+private let packageVersion = "26.8.1"
 
 let package = Package(
     name: "Hive",
@@ -303,11 +303,11 @@ let package = Package(
                 "HiveSDK.swift"
             ]
         ),
-        xcframeworkTarget(name: "HIVECore", id: "767102686", checksum: "f8a7ab5c244bbf066b8737166d923323376f2baa1be13edc265f0d6a81a53c9c"),
-        xcframeworkTarget(name: "HIVEProtocol", id: "767103533", checksum: "5cdfde9fac940bf751dd80700ff05605da8d8b7b9f825bc9676bb68c57fe3a30"),
-        xcframeworkTarget(name: "HIVEUI", id: "767103965", checksum: "49266b590750d92a7597793034a68fb7b5d53efa630060b6e3f1a1a746f881d3"),
-        xcframeworkTarget(name: "HIVEService", id: "767103791", checksum: "f4ea7dec7106466bf17f002d3711ab969b4ce49cecdc0f5b13bfe22e94ff4710"),
-        xcframeworkTarget(name: "HiveEventBroadcast", id: "767102868", checksum: "cb7188dac25f786c055bfd71fa30544be6dfc97beadf02800f109e052d9feff2"),
+        xcframeworkTarget(name: "HIVECore", id: "898977758", checksum: "e4464ddd90493b0789598bc0acd805ab60a11d72545b1bfdb17d633d919de986"),
+        xcframeworkTarget(name: "HIVEProtocol", id: "898978659", checksum: "f0b64ddd329cf1c2cac78b4a68712a5078b340cd8cfa9f122648c9cbe567f65d"),
+        xcframeworkTarget(name: "HIVEUI", id: "898979167", checksum: "5b87aff03d0d516f2285670080d2d57799843fa482bbc3bff2e1976aa5cde0d1"),
+        xcframeworkTarget(name: "HIVEService", id: "898978922", checksum: "27e6fab6580e4ab3920d1c5f932663809cf9b89e937ed6fee7cd2af1820098e2"),
+        xcframeworkTarget(name: "HiveEventBroadcast", id: "898978142", checksum: "25a1ed3f13762046c336aa3fd4c7ea7ec7e956c17c0fb5e21239c1317ecce0a5"),
         bundleTarget(isPrefixUppercased: true, name: "Core"),
         bundleTarget(isPrefixUppercased: true, name: "UI", as: ""),
         bundleTarget(isPrefixUppercased: true, name: "Service"),
@@ -321,7 +321,7 @@ let package = Package(
             path: "SDKPlugin",
             publicHeadersPath: "."
         ),
-        xcframeworkTarget(name: "HIVE_SDK_Plugin", id: "767101689", checksum: "a61552b324fffc2c41437be4a003c721c63d9c7409587e0dfaa6bdfe2dd274e6"),
+        xcframeworkTarget(name: "HIVE_SDK_Plugin", id: "898976859", checksum: "79938b94f3b7bed0ddb0222cb71be3b32312fa8f412475dd5ffd8edfc057ef14"),
 // MARK: HIVE_SDK_UnityPlugin
         .target(
             name: "UnityPlugin",
@@ -332,7 +332,7 @@ let package = Package(
             path: "SDKUnityPlugin",
             publicHeadersPath: "."
         ),
-        xcframeworkTarget(name: "HIVE_SDK_UnityPlugin", id: "767102061", checksum: "1ae300170f31648996961efc65f2ee9497efa3800f39753e0c525c7f7090ee61"),
+        xcframeworkTarget(name: "HIVE_SDK_UnityPlugin", id: "898977300", checksum: "c7a2ac57061e6475c620de268d050cab5ccf11bacd971aac20cedae2609e25d6"),
 // MARK: HIVE_SDK_Plugin_C2S
         .target(
             name: "PluginC2S",
@@ -343,7 +343,7 @@ let package = Package(
             path: "SDKPluginC2S",
             publicHeadersPath: "."
         ),
-        xcframeworkTarget(name: "HIVE_SDK_Plugin_C2S", id: "767101616", checksum: "db8d20c7e04c3b8a7c32db7b0bd44eeb1d095dab68f8c8080934073dee373b8e"),
+        xcframeworkTarget(name: "HIVE_SDK_Plugin_C2S", id: "898976761", checksum: "02bfadc6a6b17979146478055c0487d133287b2e3ced0c7602b1f822cb29f653"),
 // MARK: HIVE_SDK_UnityPlugin_C2S
         .target(
             name: "UnityPluginC2S",
@@ -354,7 +354,7 @@ let package = Package(
             path: "SDKUnityPluginC2S",
             publicHeadersPath: "."
         ),
-        xcframeworkTarget(name: "HIVE_SDK_UnityPlugin_C2S", id: "767101888", checksum: "3b013f56e3cc30974102e1283ada705cd03f5faf30d9ba636a95b0a59b5d3ce6"),
+        xcframeworkTarget(name: "HIVE_SDK_UnityPlugin_C2S", id: "898977181", checksum: "24b5fb19d9165f35008f65826620e7dc5ae67e5c6fc22ddb08f07d0401995448"),
 // MARK: HiveAdultConfirm
         .target(
             name: "AdultConfirm",
@@ -365,7 +365,7 @@ let package = Package(
             ],
             path: "AdultConfirm"
         ),
-        xcframeworkTarget(name: "HiveAdultConfirm", id: "767102287", checksum: "17170e431f2c9188e332e9a170523718111621a3620886f41a759190e22750ff"),
+        xcframeworkTarget(name: "HiveAdultConfirm", id: "898977531", checksum: "3df2191605a0f9a1c0d43d26eec1b680a1f92117850eb03d6abfe9c906588489"),
 // MARK: HiveAgeRangeApple
         .target(
             name: "AgeRangeApple",
@@ -375,7 +375,7 @@ let package = Package(
             ],
             path: "AgeRangeApple"
         ),
-        xcframeworkTarget(name: "HiveAgeRangeApple", id: "767102334", checksum: "0cd084fd51f27b460f6bf438d90fdf3dd38fc7731a33d62b12661e8c570fcb1e"),
+        xcframeworkTarget(name: "HiveAgeRangeApple", id: "898977574", checksum: "32851718d7dadf4a9e134f9c51414e21b0a74ab017fbacbecc3344fe33360eac"),
 // MARK: HiveAgeRangePermissionApple
         .target(
             name: "AgeRangePermissionApple",
@@ -386,7 +386,7 @@ let package = Package(
             ],
             path: "AgeRangePermissionApple"
         ),
-        xcframeworkTarget(name: "HiveAgeRangePermissionApple", id: "767102388", checksum: "14c34dbc25a3a33662b7e1debda9ab44b342731c6b9530915f1bdf963febef95"),
+        xcframeworkTarget(name: "HiveAgeRangePermissionApple", id: "898977634", checksum: "0cd78f4333831d13433963a21377d71eae7cf5056edbb71568412e9e72dfcdc7"),
 // MARK: HiveAnalyticsConsentMode
         .target(
             name: "AnalyticsConsentMode",
@@ -397,7 +397,7 @@ let package = Package(
             ],
             path: "AnalyticsConsentMode"
         ),
-        xcframeworkTarget(name: "HiveAnalyticsConsentMode", id: "767102489", checksum: "ca35ceaaba93367c38f23199d35f58a4df06e160551fd67d4da53102def80b5a"),
+        xcframeworkTarget(name: "HiveAnalyticsConsentMode", id: "898977680", checksum: "f6c244888c9095a09441fa78d87a5443d9b30da0ce9d679e09759502fb8e6fc9"),
         bundleTarget(name: "AnalyticsConsentMode"),
 // MARK: HiveChat
         .target(
@@ -408,7 +408,7 @@ let package = Package(
             ],
             path: "Chat"
         ),
-        xcframeworkTarget(name: "HiveChat", id: "767102601", checksum: "6e5c803ad53a431f458829d2fb194490107f74b06e4f6988d8ff8bea14a8d627"),
+        xcframeworkTarget(name: "HiveChat", id: "898977731", checksum: "49db4c513332570fa6d9462d63cd8134a80b6def1ec2880a8b3021647c5d04a4"),
 // MARK: HiveDataStore
         .target(
             name: "DataStore",
@@ -418,7 +418,7 @@ let package = Package(
             ],
             path: "DataStore"
         ),
-        xcframeworkTarget(name: "HiveDataStore", id: "767102719", checksum: "84a83f896fc5f7f879a8e4bb160dcc523556a97dafa04ca58cc465cb90714f55"),
+        xcframeworkTarget(name: "HiveDataStore", id: "898977960", checksum: "aaa3e80b5f27d72bb6741026397ab649b3246c903156c5aea4adc31254391c59"),
 // MARK: HiveDeviceManagement
         .target(
             name: "DeviceManagement",
@@ -429,7 +429,7 @@ let package = Package(
             ],
             path: "DeviceManagement"
         ),
-        xcframeworkTarget(name: "HiveDeviceManagement", id: "767102802", checksum: "21837823e3f0512b08080e0126486af22ccd1c0e7b208598985c91ec6e761b13"),
+        xcframeworkTarget(name: "HiveDeviceManagement", id: "898978019", checksum: "84295fcd6eb628ffea888e11e2af2a5502baedd94d6fc6c1869871ccf47496ab"),
         bundleTarget(name: "DeviceManagement"),
 // MARK: HIVEExtensions
         .target(
@@ -440,7 +440,7 @@ let package = Package(
             ],
             path: "Extensions"
         ),
-        xcframeworkTarget(name: "HIVEExtensions", id: "767102930", checksum: "9b7f4546238816bb29a5cf586ad3cd5d8637ed72d4f06dfcde0500c6533a5641"),
+        xcframeworkTarget(name: "HIVEExtensions", id: "898978187", checksum: "74afc5152a624f10cab4d5bcdd96ff3277cd34cc7eba11689b6e03daff8d8982"),
 // MARK: HIVEIAPV4
         .target(
             name: "IAPV4",
@@ -451,7 +451,7 @@ let package = Package(
             ],
             path: "IAPV4"
         ),
-        xcframeworkTarget(name: "HIVEIAPV4", id: "767103001", checksum: "27f5035b00ebec1493ff3b31a1f2dc7a2f92e95b0e83281cbb51c04b933995d5"),
+        xcframeworkTarget(name: "HIVEIAPV4", id: "898978239", checksum: "2dfd624031d717db1ce3e8c8ff987db043b1f8c69e88cd5dc09147d458975b5a"),
         bundleTarget(name: "IAPV4"),
 // MARK: HiveIAPV4Repayment
         .target(
@@ -464,7 +464,7 @@ let package = Package(
             ],
             path: "IAPV4Repayment"
         ),
-        xcframeworkTarget(name: "HiveIAPV4Repayment", id: "767103201", checksum: "a925926017f27875abde25d82ab25abb73f7a0df1ab4901eae4fe65b9d8a05f8"),
+        xcframeworkTarget(name: "HiveIAPV4Repayment", id: "898978395", checksum: "c5abf17241d84a08d7e180cb80af699fe5d1afc45640fc4659360b15c843e7d7"),
         bundleTarget(name: "IAPV4Repayment"),
 // MARK: HiveIAPV4HiveStore
         .target(
@@ -476,7 +476,7 @@ let package = Package(
             ],
             path: "IAPV4HiveStore"
         ),
-        xcframeworkTarget(name: "HiveIAPV4HiveStore", id: "767103116", checksum: "ca9a1bee5ef2496f58f425a412d20cf78b39b4b497c05b4b698f33d7c36bdcf0"),
+        xcframeworkTarget(name: "HiveIAPV4HiveStore", id: "898978347", checksum: "798fbbc5fc985ea641cf2ed6d58fd0b01d46603aadca43bd5d5718ea73ee74df"),
 // MARK: HiveIdentityVerification
         .target(
             name: "IdentityVerification",
@@ -486,7 +486,7 @@ let package = Package(
             ],
             path: "IdentityVerification"
         ),
-        xcframeworkTarget(name: "HiveIdentityVerification", id: "767103243", checksum: "71c0fd107c0272c3d67cad245135651a27a16ee5b95c1028696279890577923a"),
+        xcframeworkTarget(name: "HiveIdentityVerification", id: "898978466", checksum: "63bc09da91dda8a5d54be86aae8d715e8b5fe5be831d6d837749ae2e6ee950d7"),
 // MARK: HiveMatchMaking
         .target(
             name: "MatchMaking",
@@ -496,7 +496,7 @@ let package = Package(
             ],
             path: "MatchMaking"
         ),
-        xcframeworkTarget(name: "HiveMatchMaking", id: "767103299", checksum: "b85e2783c516b42d54ebd979541be687c53b42fb7a0cfb6b1d906f4c7482d15c"),
+        xcframeworkTarget(name: "HiveMatchMaking", id: "898978518", checksum: "0365f2704b40e372380063bd365fa3e403d8c847aa4252a03d9d5334babd81dc"),
 // MARK: HivePromotion
         .target(
             name: "Promotion",
@@ -507,7 +507,7 @@ let package = Package(
             ],
             path: "Promotion"
         ),
-        xcframeworkTarget(name: "HivePromotion", id: "767103349", checksum: "cfd7f67b49125dc54177ed0e5d578fd4192381b134928d265a8e795d720ccd6e"),
+        xcframeworkTarget(name: "HivePromotion", id: "898978561", checksum: "80c6c327de3e06b76f4aa5a7477a5b321e14a48e970fc4b6f373677e2f66adc4"),
         bundleTarget(name: "Promotion"),
 // MARK: HiveRealNameVerification
         .target(
@@ -519,7 +519,7 @@ let package = Package(
             ],
             path: "RealNameVerification"
         ),
-        xcframeworkTarget(name: "HiveRealNameVerification", id: "767103699", checksum: "70b407655d6100c0e345dc374793197188f952cd32a55da34726f9bac984ccfa"),
+        xcframeworkTarget(name: "HiveRealNameVerification", id: "898978798", checksum: "e425e4aa1057003fe068f6cf71fd6d6d5307a9f2ff2acbfcd3641498ac0282e4"),
         bundleTarget(name: "RealNameVerification"),
 // MARK: HiveRecaptcha
         .target(
@@ -531,7 +531,7 @@ let package = Package(
             ],
             path: "Recaptcha"
         ),
-        xcframeworkTarget(name: "HiveRecaptcha", id: "767103763", checksum: "547efdfbb5edba199e75a704a2f74a1f748e8c9bdd76b5c3ac43f3e395895332"),
+        xcframeworkTarget(name: "HiveRecaptcha", id: "898978857", checksum: "16098a21451df5b49e96f49aa3a69fc9805d5fd47fc011a37d4c4eb5caa00c78"),
 // MARK: HiveAnalyticsProviderAdjust
         .target(
             name: "AnalyticsProviderAdjust",
@@ -542,7 +542,7 @@ let package = Package(
             ],
             path: "AnalyticsProviderAdjust"
         ),
-        xcframeworkTarget(name: "ProviderAdjust", id: "767104041", checksum: "ad7cb1ecf471b1bb30210fa137b1bf86a895fe97134a28e4f3eed0b84935ebdf"),
+        xcframeworkTarget(name: "ProviderAdjust", id: "898979216", checksum: "b6ab537d2e7466449c907869bd3f69a3ddb31221d540f102151012defd9eba72"),
 // MARK: HiveAnalyticsProviderAppsFlyer
         .target(
             name: "AnalyticsProviderAppsFlyer",
@@ -553,7 +553,7 @@ let package = Package(
             ],
             path: "AnalyticsProviderAppsFlyer"
         ),
-        xcframeworkTarget(name: "ProviderAppsFlyer", id: "767104166", checksum: "f214e833066151d0f0b69a69896128615df2eabf493dd35135648774f157c3d4"),
+        xcframeworkTarget(name: "ProviderAppsFlyer", id: "898979374", checksum: "9a03c038c74e7bd69c0d9acbc65b15e29edb5b81ecfeee39e5cb1f3256d23ca2"),
 // MARK: HiveAnalyticsProviderFirebase
         .target(
             name: "AnalyticsProviderFirebase",
@@ -564,7 +564,7 @@ let package = Package(
             ],
             path: "AnalyticsProviderFirebase"
         ),
-        xcframeworkTarget(name: "ProviderFirebase", id: "767104334", checksum: "cc74badb2e0c93dc93d4dcc41cb838da61498b84c9404818bc82ff77478e19ec"),
+        xcframeworkTarget(name: "ProviderFirebase", id: "898979472", checksum: "d699244b6683b1e72172344cd0d679e955dc0a1dbe702c1ed77913e4e264cf97"),
 // MARK: HiveAnalyticsProviderSingular
         .target(
             name: "AnalyticsProviderSingular",
@@ -575,7 +575,7 @@ let package = Package(
             ],
             path: "AnalyticsProviderSingular"
         ),
-        xcframeworkTarget(name: "ProviderSingular", id: "767104676", checksum: "ada92a7aa675e86c5ae2ce33b966eabeceacbe4e0d5b0d76de7b8f3cf3da10f4"),
+        xcframeworkTarget(name: "ProviderSingular", id: "898979855", checksum: "2407fd5fef6d0dcc24a310a423aacc687e330bf068e1bee72f276e6d3b961f86"),
 // MARK: HiveAuthV4ProviderApple(GameCenter)
         .target(
             name: "AuthV4ProviderAppleGameCenter",
@@ -585,7 +585,7 @@ let package = Package(
             ],
             path: "AuthV4ProviderAppleGameCenter"
         ),
-        xcframeworkTarget(name: "ProviderApple", id: "767104109", checksum: "cfa1b7c9d68adc75299b7ee21f1de3509b56a453265eca9f897d2794475c516a"),
+        xcframeworkTarget(name: "ProviderApple", id: "898979274", checksum: "5147989ff0008e6f1147820a5384d3558777f241f21e8f7da8d084c56ca02d28"),
 // MARK: HiveAuthV4ProviderFacebook
         .target(
             name: "AuthV4ProviderFacebook",
@@ -598,7 +598,7 @@ let package = Package(
             ],
             path: "AuthV4ProviderFacebook"
         ),
-        xcframeworkTarget(name: "ProviderFacebook", id: "767104248", checksum: "c14e89b5e4153c1971663afb4edbfa8c2c64f1e1b4992c7d577f417121b9d3fc"),
+        xcframeworkTarget(name: "ProviderFacebook", id: "898979454", checksum: "d0d7e406d32aa33020038248feea088dd210b3096e04a1b67ea1b5480da81398"),
 // MARK: HiveAuthV4ProviderFuntap
         .target(
             name: "AuthV4ProviderFuntap",
@@ -608,7 +608,7 @@ let package = Package(
             ],
             path: "AuthV4ProviderFuntap"
         ),
-        xcframeworkTarget(name: "ProviderFuntap", id: "767104400", checksum: "57866611d8b305e669d6fe7eeed5efa150936cce9b45b1395e8abe3ca035136b"),
+        xcframeworkTarget(name: "ProviderFuntap", id: "898979638", checksum: "234d5840795d229cd27c28532687b403e51f33651615bbf4d13be1e744fe9b7f"),
 // MARK: HiveAuthV4ProviderGoogle
         .target(
             name: "AuthV4ProviderGoogle",
@@ -619,7 +619,7 @@ let package = Package(
             ],
             path: "AuthV4ProviderGoogle"
         ),
-        xcframeworkTarget(name: "ProviderGoogle", id: "767104449", checksum: "535d49d3a2a33fca825af8af50e72189b2eebe95cc9a329837e8b97aec8f56bb"),
+        xcframeworkTarget(name: "ProviderGoogle", id: "898979689", checksum: "86e35814ed26f79915f054503769994f2cee6266793f0ba967e155a112ce6b53"),
 // MARK: HiveAuthV4ProviderHive
         .target(
             name: "AuthV4ProviderHive",
@@ -629,7 +629,7 @@ let package = Package(
             ],
             path: "AuthV4ProviderHive"
         ),
-        xcframeworkTarget(name: "ProviderHive", id: "767104519", checksum: "d64bbce556e543855cfc56bd728d7c22f627f732bbb6bc7262407f2b91f0d27e"),
+        xcframeworkTarget(name: "ProviderHive", id: "898979761", checksum: "ed9af719b0e3ff5820f5f7da14f2399353faedc2acde7bcd3cba08fe28651c92"),
 // MARK: HiveAuthV4ProviderSignInApple
         .target(
             name: "AuthV4ProviderSignInApple",
@@ -639,7 +639,7 @@ let package = Package(
             ],
             path: "AuthV4ProviderSignInApple"
         ),
-        xcframeworkTarget(name: "ProviderSignInApple", id: "767104604", checksum: "6059535f9eb53717dca6a28259e4d79538e58c463cf9010c478aa7a637ae1f17"),
+        xcframeworkTarget(name: "ProviderSignInApple", id: "898979807", checksum: "1d5ffd21a290b80c487ce3c5963f7fc8b72ca6c09c68d238743b90029606df9c"),
 // MARK: HiveAuthV4ProviderSteam
         .target(
             name: "AuthV4ProviderSteam",
@@ -649,7 +649,7 @@ let package = Package(
             ],
             path: "AuthV4ProviderSteam"
         ),
-        xcframeworkTarget(name: "ProviderSteam", id: "767104795", checksum: "08ca6e8f33033af4be9e3a762d35f2a448fc77a98614ffdc147ecf1cf9f18c8c"),
+        xcframeworkTarget(name: "ProviderSteam", id: "898979905", checksum: "d18ebc20e232c5c45af1db0cda016627f77d65b1a6986e173e8bd923c7e1be0b"),
 // MARK: HiveAuthV4ProviderTelegram
         .target(
             name: "AuthV4ProviderTelegram",
@@ -659,7 +659,7 @@ let package = Package(
             ],
             path: "AuthV4ProviderTelegram"
         ),
-        xcframeworkTarget(name: "ProviderTelegram", id: "767104880", checksum: "69a5c974a61277e8c278548744977fb32ed6ac77f42483f824bcebad75455c84"),
+        xcframeworkTarget(name: "ProviderTelegram", id: "898979974", checksum: "a275be3ad221f5a31bad00f8cc537220a83da14b14d773c2401df34e9a0d4faa"),
 // MARK: HiveAuthV4ProviderVK
         .target(
             name: "AuthV4ProviderVK",
@@ -669,7 +669,7 @@ let package = Package(
             ],
             path: "AuthV4ProviderVK"
         ),
-        xcframeworkTarget(name: "ProviderVK", id: "767104952", checksum: "74e78dc553be82e68bce96922f9b74402f4e158f40cd416b4b95961e5ea7d2c3"),
+        xcframeworkTarget(name: "ProviderVK", id: "898980014", checksum: "b7d87e554c2fa9ac820b2894c4afe15444eddd929246d387094f375e97b61a3f"),
 // MARK: HiveAuthV4ProviderWeverse
         .target(
             name: "AuthV4ProviderWeverse",
@@ -679,7 +679,7 @@ let package = Package(
             ],
             path: "AuthV4ProviderWeverse"
         ),
-        xcframeworkTarget(name: "ProviderWeverse", id: "767105029", checksum: "0a0332cf6719341591b93427b3949a33ec336ed84a57e568500cd522cf59db3c"),
+        xcframeworkTarget(name: "ProviderWeverse", id: "898980057", checksum: "4b0c5f38818e03650e3ee3aba42b32974dd70185d066119810a5fc6531158e1a"),
 // MARK: HiveAuthV4ProviderX
         .target(
             name: "AuthV4ProviderX",
@@ -689,7 +689,7 @@ let package = Package(
             ],
             path: "AuthV4ProviderX"
         ),
-        xcframeworkTarget(name: "ProviderX", id: "767105107", checksum: "bccd5f1aa5b62284d5655537616c9fb3d655c5384a42d520fac61525e78cc92b"),
+        xcframeworkTarget(name: "ProviderX", id: "898980101", checksum: "930ece750bd216779f0ed12c85e75251003daf275e868999ded959a3e566e869"),
 // MARK: HiveAuthV4ProviderDMM
         .target(
             name: "AuthV4ProviderDMM",
@@ -701,9 +701,9 @@ let package = Package(
             ],
             path: "AuthV4ProviderDMM"
         ),
-        xcframeworkTarget(name: "ProviderDMM", id: "767104205", checksum: "7fbc3d642ec114a3122368c0af28a1559c9288ee652d83bb538c657a0423d9d8"),
-        xcframeworkTarget(name: "DMMGamesLinkIDSDK", id: "767101494", checksum: "f517a2fa1d80f730d614a39fdada85108e9e09b5da745c45cefd38a999c077c9"),
-        xcframeworkTarget(name: "DMMOpenAuthSDK", id: "767101564", checksum: "037f02efeefeff83c0323836f60ffa745d57b1b115a317cbe05099cc3de906fd")
+        xcframeworkTarget(name: "ProviderDMM", id: "898979424", checksum: "6bba27e4e7eaa9752e5f1959970cffe956d404fb21825c059358c0ade36504cc"),
+        xcframeworkTarget(name: "DMMGamesLinkIDSDK", id: "898976653", checksum: "2918ef14babe2b18230b14871a40d9834219e6b143502dde09c06ff7a1161e66"),
+        xcframeworkTarget(name: "DMMOpenAuthSDK", id: "898976703", checksum: "96cfd7a6ee0b5bc58a48dac6ff08f169b632be6868ff9faf701375c64c4830b3")
     ]
 )
 
